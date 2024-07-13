@@ -1,0 +1,1 @@
+Diceriffic doesn't collect any data, period.
